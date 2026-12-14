@@ -22,11 +22,11 @@ Hello World est une application qui permet de découvrir et d'apprendre les salu
 
 ## Membres du groupe
 
-- Alae LIDOUH
+- ALAE LIDOUH
 
-- Hanifa IKAMA
+- HANIFA IKAMA
 
-- Samah LATRACHE
+- SAMAH LATRACHE
 
 
 
