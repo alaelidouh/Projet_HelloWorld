@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello World - Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Quiz - Hello World</h1>
+    <p>Testez vos connaissances en langues !</p>
+
+    <h3>Comment dit-on Bonjour en anglais ?</h3>
+
+    <button onclick="verifier('Hello')">Hello</button>
+    <button onclick="verifier('Hola')">Hola</button>
+    <button onclick="verifier('Ciao')">Ciao</button>
+
+    <p id="resultat"></p>
+    <p id="score">Score : 0</p>
+
+    <script>
+        let points = 0;
+
+        function verifier(reponse) {
+            if (reponse === "Hello") {
+                document.getElementById("resultat").textContent =
+                    "Bonne réponse ! Bravo !";
+                points++;
+            } else {
+                document.getElementById("resultat").textContent =
+                    "Mauvaise réponse ! Réessayez.";
+            }
+
+            document.getElementById("score").textContent =
+                "Score : " + points;
+        }
+    </script>
+
+</body>
+</html>
