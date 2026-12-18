@@ -179,7 +179,7 @@ function prononcer(id, contexte) {
         ? salutation.formel
         : salutation.informel;
 
-    const voix = new SpeechSynthesisUtterance(texte);
+    const voix = new SpeechSynthesisUtterance(texte.replace(/\//g, ", "));
 
     voix.lang = salutation.codeLangue;
     voix.rate = 0.8;
