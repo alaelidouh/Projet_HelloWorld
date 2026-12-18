@@ -62,6 +62,9 @@ function afficherSalutations(liste) {
                         <button onclick="prononcer(${salutation.id}, 'formel')">
                             🔊
                         </button>
+                        <button onclick="copierSalutation(${salutation.id}, 'formel')">
+                            📋 Copier
+                        </button>
                     </p>
                 ` : ""}
 
@@ -70,6 +73,9 @@ function afficherSalutations(liste) {
                         <strong>Informel :</strong> ${salutation.informel}
                         <button onclick="prononcer(${salutation.id}, 'informel')">
                             🔊
+                        </button>
+                        <button onclick="copierSalutation(${salutation.id}, 'informel')">
+                            📋 Copier
                         </button>
                     </p>
                 ` : ""}
@@ -87,6 +93,21 @@ function afficherSalutations(liste) {
             </div>
         `;
     });
+}
+
+// Copier une salutation
+function copierSalutation(id, contexte) {
+    const salutation = salutations.find(element => element.id === id);
+
+    if (!salutation) return;
+
+    const texte = contexte === "formel"
+        ? salutation.formel
+        : salutation.informel;
+
+    navigator.clipboard.writeText(texte)
+        .then(() => alert("Salutation copiée !"))
+        .catch(() => alert("Impossible de copier la salutation."));
 }
 
 // Recherche et filtrage
