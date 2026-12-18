@@ -9,13 +9,10 @@ Hello World est une application qui permet de découvrir et d'apprendre les salu
 
 
 ## Fonctionnalités prévues
-
 - Recherche par pays, région et langue.
-
 - Salutations formelles et informelles.
-
-- Prononciation des salutations.
-
+- Prononciation audio des salutations.
+- Copie des salutations dans le presse-papiers.
 - Gestion des favoris.
 
 
