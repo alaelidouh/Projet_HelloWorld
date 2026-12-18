@@ -184,6 +184,12 @@ function prononcer(id, contexte) {
     voix.lang = salutation.codeLangue;
     voix.rate = 0.8;
 
+    voix.onerror = function(event) {
+    if (event.error !== "canceled" && event.error !== "interrupted") {
+        alert("La prononciation audio est indisponible pour cette langue sur votre navigateur.");
+    }
+};
+
     window.speechSynthesis.cancel();
     window.speechSynthesis.speak(voix);
 }
