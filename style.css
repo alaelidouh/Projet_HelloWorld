@@ -103,3 +103,61 @@ footer {
 footer p {
     margin: 5px 0;
 }
+
+/* Amélioration de la présentation des cartes */
+
+#salutations {
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+}
+
+.carte {
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+}
+
+.carte p:has(button) {
+    background-color: #f1f5f9;
+    padding: 12px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 7px;
+}
+
+.carte p:has(button) strong {
+    grid-column: 1 / -1;
+    color: #64748b;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+/* Boutons audio */
+.carte button[onclick^="prononcer"] {
+    background-color: #dbeafe;
+    color: #2563eb;
+    padding: 8px;
+}
+
+/* Boutons de copie */
+.carte button[onclick^="copierSalutation"] {
+    background-color: #e2e8f0;
+    color: #334155;
+    padding: 8px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* Alignement des favoris */
+.carte > button {
+    width: 100%;
+    margin-top: auto;
+}
+
+/* Adaptation aux téléphones */
+@media (max-width: 600px) {
+    #salutations {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
