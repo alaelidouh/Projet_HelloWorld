@@ -3,7 +3,6 @@ let salutations = [];
 let favoris = JSON.parse(localStorage.getItem("favoris") || "[]");
 let afficherFavoris = false;
 
-// Chargement des données JSON
 fetch("salutations.json")
     .then(reponse => {
         if (!reponse.ok) {
